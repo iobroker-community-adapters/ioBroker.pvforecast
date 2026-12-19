@@ -139,7 +139,7 @@
     },
     "globalDependencies": [
       {
-        "admin": ">=7.7.22"
+        "admin": ">=8.3.15"
       }
     ],
     "dependencies": [
