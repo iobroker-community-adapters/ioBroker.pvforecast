@@ -26,10 +26,10 @@
     "url": "https://github.com/iobroker-community-adapters/ioBroker.pvforecast"
   },
   "engines": {
-    "node": ">=22.19.0"
+    "node": ">=22.22.2"
   },
   "dependencies": {
-    "@iobroker/adapter-core": "^3.4.3",
+    "@iobroker/adapter-core": "^3.5.0",
     "axios": "^1.22.0",
     "cron": "^4.4.2",
     "moment": "^2.31.0"
