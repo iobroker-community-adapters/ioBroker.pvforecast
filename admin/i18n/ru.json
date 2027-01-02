@@ -20,7 +20,6 @@
     "Options": "Опции",
     "PV-Systems": "Фотоэлектрические системы",
     "Poll interval": "Интервал опроса",
-    "Save to InfluxDB": "Сохранить в InfluxDB",
     "States for every hour": "Штаты за каждый час",
     "Step size for hourly values": "Размер шага для часовых значений",
     "Valid titlt values: 0° (horizontal) to 90° (vertical)": "Допустимые значения titlt: от 0° (по горизонтали) до 90° (по вертикали)",

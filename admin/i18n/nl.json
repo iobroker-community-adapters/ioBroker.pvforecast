@@ -20,7 +20,6 @@
     "Options": "Opties",
     "PV-Systems": "PV-systemen",
     "Poll interval": "Poll-interval",
-    "Save to InfluxDB": "Opslaan in InfluxDB",
     "States for every hour": "Staten voor elk uur",
     "Step size for hourly values": "Stapgrootte voor uurwaarden",
     "Valid titlt values: 0° (horizontal) to 90° (vertical)": "Geldige titlt-waarden: 0° (horizontaal) tot 90° (verticaal)",

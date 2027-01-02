@@ -20,7 +20,6 @@
     "Options": "Opzioni",
     "PV-Systems": "Sistemi FV",
     "Poll interval": "Intervallo sondaggio",
-    "Save to InfluxDB": "Salva su InfluxDB",
     "States for every hour": "Stati per ogni ora",
     "Step size for hourly values": "Dimensioni del passo per valori orari",
     "Valid titlt values: 0° (horizontal) to 90° (vertical)": "Valori di inclinazione validi: da 0° (orizzontale) a 90° (verticale)",

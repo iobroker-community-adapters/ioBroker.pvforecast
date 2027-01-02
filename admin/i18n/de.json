@@ -20,7 +20,6 @@
     "Options": "Optionen",
     "PV-Systems": "PV-Anlagen",
     "Poll interval": "Abfrageintervall",
-    "Save to InfluxDB": "In InfluxDB speichern",
     "States for every hour": "Zustände für jede Stunde",
     "Step size for hourly values": "Schrittweite für Stundenwerte",
     "Valid titlt values: 0° (horizontal) to 90° (vertical)": "Gültige Neigungswerte: 0° (horizontal) bis 90° (vertikal)",

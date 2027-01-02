@@ -20,7 +20,6 @@
     "Options": "Options",
     "PV-Systems": "PV-Systems",
     "Poll interval": "Poll interval",
-    "Save to InfluxDB": "Save to InfluxDB",
     "States for every hour": "States for every hour",
     "Step size for hourly values": "Step size for hourly values",
     "Valid titlt values: 0° (horizontal) to 90° (vertical)": "Valid titlt values: 0° (horizontal) to 90° (vertical)",

@@ -20,7 +20,6 @@
     "Options": "Choix",
     "PV-Systems": "Systèmes PV",
     "Poll interval": "Intervalle d'interrogation",
-    "Save to InfluxDB": "Enregistrer dans InfluxDB",
     "States for every hour": "États pour chaque heure",
     "Step size for hourly values": "Taille de pas pour les valeurs horaires",
     "Valid titlt values: 0° (horizontal) to 90° (vertical)": "Valeurs de titre valides : 0° (horizontal) à 90° (vertical)",

@@ -20,7 +20,6 @@
     "Options": "选项",
     "PV-Systems": "光伏系统",
     "Poll interval": "轮询间隔",
-    "Save to InfluxDB": "保存到 InfluxDB",
     "States for every hour": "每小时的状态",
     "Step size for hourly values": "每小时值的步长",
     "Valid titlt values: 0° (horizontal) to 90° (vertical)": "有效的倾斜值：0°（水平）到 90°（垂直）",

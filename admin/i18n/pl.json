@@ -20,7 +20,6 @@
     "Options": "Opcje",
     "PV-Systems": "Systemy fotowoltaiczne",
     "Poll interval": "Interwał sondowania",
-    "Save to InfluxDB": "Zapisz w InfluxDB",
     "States for every hour": "Stany na każdą godzinę",
     "Step size for hourly values": "Wielkość kroku dla wartości godzinowych",
     "Valid titlt values: 0° (horizontal) to 90° (vertical)": "Prawidłowe wartości titlt: 0° (w poziomie) do 90° (w pionie)",
