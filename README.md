@@ -40,6 +40,7 @@ Provides forecast data from [forecast.solar](https://forecast.solar), [Solcast](
 
 ### **WORK IN PROGRESS**
 - (copilot) Adapter requires node.js >= 22.22.2 now
+- (@Apollon77) Revised all texts and the translations
 <!--
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**

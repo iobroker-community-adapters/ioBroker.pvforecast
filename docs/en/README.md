@@ -89,7 +89,7 @@ In API v2, all plant configuration (orientation, tilt, power) is managed directl
 4. **Subscription tier**: Free / Light / Plus (determines poll interval automatically)
 5. **Forecast days**: Number of forecast days (Free: max 2 – today and tomorrow; Light/Plus: max 7)
 
-**Plant table (v2):** At least one entry is required. The name is used for display; the optional peak power is used for the "Installed power" state. The adapter requests per-string data from the v2 API and maps each string to the configured plant by position (plant 1 → string 0, plant 2 → string 1, etc.). This allows individual per-plant forecasts. If no string data is available, the site total is stored under the first plant.
+**Plant table (v2):** At least one entry is required. The name is used for display; the optional peak power is used for the `power.installed` state. The adapter requests per-string data from the v2 API and maps each string to the configured plant by position (plant 1 → string 0, plant 2 → string 1, etc.). This allows individual per-plant forecasts. If no string data is available, the site total is stored under the first plant.
 
 ### pvnode API v1
 
