@@ -39,6 +39,6 @@
     "pvnode tier help": "自动设置轮询间隔。Free：每天一次（24 小时）。Light：每小时一次。Plus：每 10 分钟临近预报。",
     "pvnode tier light": "Light（每小时更新）",
     "pvnode tier plus": "Plus（临近预报，每 10 分钟）",
-    "pvnode v2 plant info": "使用 API v2 时，电站配置（朝向、倾角、功率）通过站点 ID 在 pvnode 门户中管理。此处只需填写显示名称，并可选填写用于“装机功率”状态的峰值功率。",
+    "pvnode v2 plant info": "使用 API v2 时，电站配置（朝向、倾角、功率）通过站点 ID 在 pvnode 门户中管理。此处只需填写显示名称，并可选填写用于“power.installed”状态的峰值功率。",
     "uses system config if empty": "为空时使用系统设置"
 }

@@ -39,6 +39,6 @@
     "pvnode tier help": "Stelt het opvraaginterval automatisch in. Free: eenmaal per dag (24 u). Light: elk uur. Plus: nowcasting elke 10 min.",
     "pvnode tier light": "Light (elk uur bijgewerkt)",
     "pvnode tier plus": "Plus (nowcasting, elke 10 min)",
-    "pvnode v2 plant info": "Met API v2 wordt de installatieconfiguratie (oriëntatie, helling, vermogen) in het pvnode-portaal beheerd via de site-ID. Hier zijn alleen de naam voor de weergave en optioneel het piekvermogen voor de toestand 'Geïnstalleerd vermogen' nodig.",
+    "pvnode v2 plant info": "Met API v2 wordt de installatieconfiguratie (oriëntatie, helling, vermogen) in het pvnode-portaal beheerd via de site-ID. Hier zijn alleen de naam voor de weergave en optioneel het piekvermogen voor de toestand 'power.installed' nodig.",
     "uses system config if empty": "Leeg: de systeeminstellingen worden gebruikt"
 }

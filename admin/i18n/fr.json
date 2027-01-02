@@ -39,6 +39,6 @@
     "pvnode tier help": "Définit automatiquement l'intervalle d'interrogation. Free : une fois par jour (24 h). Light : toutes les heures. Plus : nowcasting toutes les 10 min.",
     "pvnode tier light": "Light (mises à jour horaires)",
     "pvnode tier plus": "Plus (nowcasting, toutes les 10 min)",
-    "pvnode v2 plant info": "Avec l'API v2, la configuration de l'installation (orientation, inclinaison, puissance) est gérée sur le portail pvnode via l'ID de site. Ici, seuls le nom pour l'affichage et, en option, la puissance crête pour l'état « Puissance installée » sont nécessaires.",
+    "pvnode v2 plant info": "Avec l'API v2, la configuration de l'installation (orientation, inclinaison, puissance) est gérée sur le portail pvnode via l'ID de site. Ici, seuls le nom pour l'affichage et, en option, la puissance crête pour l'état « power.installed » sont nécessaires.",
     "uses system config if empty": "Vide : les paramètres système sont utilisés"
 }

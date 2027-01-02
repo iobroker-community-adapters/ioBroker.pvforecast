@@ -39,6 +39,6 @@
     "pvnode tier help": "Sets the poll interval automatically. Free: once a day (24 h). Light: every hour. Plus: nowcasting every 10 min.",
     "pvnode tier light": "Light (hourly updates)",
     "pvnode tier plus": "Plus (nowcasting, every 10 min)",
-    "pvnode v2 plant info": "With API v2, the plant configuration (orientation, tilt, power) is managed on the pvnode portal via the site ID. Here only the name for the display and optionally the peak power for the state \"Installed power\" are needed.",
+    "pvnode v2 plant info": "With API v2, the plant configuration (orientation, tilt, power) is managed on the pvnode portal via the site ID. Here only the name for the display and optionally the peak power for the state \"power.installed\" are needed.",
     "uses system config if empty": "Uses the system settings if empty"
 }

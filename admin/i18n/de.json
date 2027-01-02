@@ -39,6 +39,6 @@
     "pvnode tier help": "Legt das Abfrageintervall automatisch fest. Free: einmal am Tag (24 h). Light: stündlich. Plus: Nowcasting alle 10 min.",
     "pvnode tier light": "Light (stündliche Aktualisierung)",
     "pvnode tier plus": "Plus (Nowcasting, alle 10 min)",
-    "pvnode v2 plant info": "Mit der API v2 wird die Anlagenkonfiguration (Ausrichtung, Neigung, Leistung) im pvnode-Portal über die Site-ID verwaltet. Hier werden nur der Name für die Anzeige und optional die Spitzenleistung für den Zustand „Installierte Leistung“ benötigt.",
+    "pvnode v2 plant info": "Mit der API v2 wird die Anlagenkonfiguration (Ausrichtung, Neigung, Leistung) im pvnode-Portal über die Site-ID verwaltet. Hier werden nur der Name für die Anzeige und optional die Spitzenleistung für den Zustand „power.installed“ benötigt.",
     "uses system config if empty": "Leer: Die Systemeinstellungen werden verwendet"
 }
