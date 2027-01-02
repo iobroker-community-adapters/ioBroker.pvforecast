@@ -5,16 +5,16 @@
     "news": {
       "7.0.0": {
         "en": "Adapter requires node.js >= 22.19.0 now\nChange Free Tier Forecast from only today to today and tomorrow\nFix pvnode v2 Plus tier only fetching every 60 minutes instead of every 10 minutes\npvnode: Add daily energy states for additional forecast days (`energy.day2` ... `energy.day6`) for Light/Plus tier\npvnode: Add hourly states for additional forecast days (`energy.hoursDay2` ... `energy.hoursDay6`, `power.hoursDay2` ... `power.hoursDay6`) if hourly states are enabled\npvnode: Skip the request on adapter start if the stored forecast is still current (saves requests of the monthly quota)",
-        "de": "Adapter benötigt jetzt node.js >= 22.19.0\nKostenloses Kontingent von heute auf heute und morgen ändern\nFix pvnode v2 Plus, der nur alle 60 Minuten statt alle 10 Minuten abruft\npvnode: Energiestatus für weitere Prognosetage hinzufügen (`energy.day2`... `energy.day6`) für Light/Plus\npvnode: Stundentage für weitere Prognosetage hinzufügen (`Energy.HoursDay2`... „Energie. Stunde Tag 6“, „Leistung. Stunde Tag 2“... `Power.HoursDay6`) bei aktiviertem Stundenstatus\npvnode: Überspringe die Anfrage beim Adapterstart, wenn der Forecast noch aktuell ist (speichert Anfragen pro Monat)",
-        "ru": "Теперь для адаптера требуется файл node.js >= 22.19.0\nИзмените прогноз уровня бесплатного пользования с сегодняшнего дня на сегодня и завтра\nИсправлено: уровень pvnode v2 Plus загружается только каждые 60 минут, а не каждые 10 минут\npvnode: Добавьте ежедневные энергетические состояния для дополнительных дней прогноза (`energy.day2`... `energy.day6`) для уровня Light/Plus\npvnode: добавьте почасовые состояния для дополнительных дней прогноза (`Energy.HoursDay2`... «Энергия. Часы, день 6», «Мощность. Часы, день 2»... `Power.HoursDay6`), если включены почасовые режимы\npvnode: пропустите запрос при запуске адаптера, если сохраненный прогноз все еще актуален (сохраняет запросы месячной квоты)",
-        "pt": "O adaptador exige node.js >= 22.19.0\nMude a previsão de nível gratuito de hoje para hoje e amanhã\nCorrige a busca do nível pvnode v2 Plus a cada 60 minutos em vez de 10\npvnode: Adicione estados de energia diários a mais dias previstos (`energy.day2`... `energy.day6`) para Light/Plus\npvnode: Adicione estados horários para mais dias previstos (`Energy.hoursDay2`... `Energia.horas.Day6`, `Power.H.Day2`... `power.hoursDay6`) se ativar horários\npvnode: ignore a solicitação ao iniciar o adaptador se a previsão ainda for atual (salva a cota mensal)",
-        "nl": "Voor de adapter is nu node.js >= 22.19.0 nodig\nFree Tier Forecast wijzigen van alleen vandaag naar vandaag en morgen\nFix: de pvnode v2 Plus-laag wordt slechts elke 60 minuten opgehaald in plaats van elke 10 minuten\npvnode: Voeg dagelijkse energietoestanden toe voor extra voorspellingsdagen (`energy.day2`... `energy.day6`) voor de Light/Plus-laag\npvnode: Voeg uurstaten toe voor extra prognosedagen (`Energy.HoursDay2`... `Energie. HoursDay6`, `Power.HoursDay2`... `Power.HoursDay6`) als de uurstatussen zijn ingeschakeld\npvnode: Sla het verzoek over bij het starten van de adapter als de opgeslagen voorspelling nog steeds actueel is (slaat aanvragen voor het maandelijkse quotum op)",
-        "fr": "Adapter nécessite node.js >= 22.19.0\nModifier Free Tier Forecast d'aujourd'hui à aujourd'hui et demain\nFix pvnode v2 Plus qui ne récupérait que toutes les 60 minutes au lieu de 10\npvnode : Ajoutez des états énergétiques quotidiens pour d'autres jours de prévision (`energy.day2`... `energy.day6`) pour le niveau Light/Plus\npvnode : Ajoutez des états horaires pour d'autres jours de prévision (`Energy.HoursDay2`... `Energy.HoursDay6`, `Power.HoursDay2`... `Power.HoursDay6`) si l'heure est activée\npvnode : Ignorez la demande au démarrage de l'adaptateur si les prévisions sont toujours à jour (enregistre les demandes de quota mensuel)",
-        "it": "Adapter richiede node.js >= 22.19.0 ora\nModifica Free Tier Forecast solo da oggi a oggi e domani\nRisolto il problema con pvnode v2 Plus ogni 60 minuti anziché ogni 10\npvnode: Aggiungi gli stati energetici giornalieri (`energy.day2`... `energy.day6`) per Light/Plus\npvnode: Aggiungi stati orari per altri giorni di previsione (`Energy.hoursDay2`... `Energy.hoursDay6`, `Power.hoursDay2`... `power.hoursDay6`) se gli stati orari sono attivi\npvnode: salta la richiesta all'avvio dell'adattatore se la previsione è ancora attuale",
-        "es": "El adaptador ahora necesita node.js >= 22.19.0\nCambie la previsión de la capa gratuita de solo hoy a hoy y mañana\nFijo pvnode v2 Plus Tier solo sale cada 60 minutos en lugar de cada 10 minutos\npvnode: Añada estados de energía diarios para otros días de previsión (`energy.day2`... `energy.day6`) para la gama Light/Plus\npvnode: Añada estados horarios para otros días de previsión (`Energy.HoursDay2`... `Energía. Horas Día 6`, `Potencia. Horas Día 2`... `Power.HoursDay6`) si se habilitan los estados horarios\npvnode: Omitir la solicitud al iniciar el adaptador si la previsión almacenada sigue vigente (guarda las solicitudes de la cuota mensual)",
-        "pl": "Adapter wymaga teraz node.js >= 22.19.0\nZmień bezpłatną prognozę poziomu tylko z dzisiaj na dziś i jutro\nNapraw pobieranie poziomu pvnode v2 Plus tylko co 60 minut zamiast co 10 minut\npvnode: Dodaj dzienne stany energii dla dodatkowych dni prognozy („energy.day2”... `energy.day6`) dla poziomu Light/Plus\npvnode: Dodaj stany godzinowe dla dodatkowych dni prognozy (`Energy.hoursDay2`... `Energia.godziny6`, `Energia.godziny2`... `Power.hoursDay6`), jeśli stany godzinowe są włączone\npvnode: Pomiń żądanie przy uruchomieniu adaptera, jeśli przechowywana prognoza jest nadal aktualna (zapisuje żądania miesięcznego limitu)",
-        "uk": "Адаптер вимагає node.js >= 22.19.0 зараз\nЗмініть безкоштовний прогноз рівня лише сьогодні на сьогодні та завтра\nВиправте рівень pvnode v2 Plus, який отримує лише кожні 60 хвилин замість кожні 10 хвилин\npvnode: Додайте щоденні енергетичні стани для додаткових прогнозних днів (`energy.day2`... `енергія.день6`) для рівня Light/Plus\npvnode: Додайте погодинні стани для додаткових днів прогнозу (`Energy.HoursDay2`... `Енергія.годинидень6`, `Сила.годинидень2`... `Power.hoursDay6`), якщо ввімкнено погодинні стани\npvnode: Пропустіть запит на запуск адаптера, якщо збережений прогноз все ще актуальний (зберігає запити щомісячної квоти)",
-        "zh-cn": "适配器现在需要 node.js >= 22.19.0\n将免费套餐预测从仅限今天更改为今天和明天\n修复 pvnode v2 Plus 等级仅每 60 分钟提取一次，而不是每 10 分钟提取一次\npvnode：为额外的预测天数添加每日能量状态（`energy.day2`...'energy.day6`) 适用于轻型/Plus等级\npvnode：为额外的预测天数添加每小时状态（`Energy.HoursDay2`...`Energy.HoursDay6`、`Power.HoursDay2`...`power.HoursDay6`)（如果启用了每小时状态）\npvnode：如果存储的预测仍然是最新的，则在适配器启动时跳过请求（保存每月配额的请求）"
+        "de": "Adapter benötigt jetzt node.js >= 22.19.0\nPrognose im Free-Tarif von nur heute auf heute und morgen geändert\nBehoben: pvnode v2 Plus-Tarif hat nur alle 60 Minuten statt alle 10 Minuten abgerufen\npvnode: Tägliche Energie-Zustände für weitere Prognosetage (`energy.day2` ... `energy.day6`) im Light-/Plus-Tarif hinzugefügt\npvnode: Stündliche Zustände für weitere Prognosetage (`energy.hoursDay2` ... `energy.hoursDay6`, `power.hoursDay2` ... `power.hoursDay6`) hinzugefügt, wenn die stündlichen Zustände aktiviert sind\npvnode: Anfrage beim Adapterstart wird übersprungen, wenn die gespeicherte Prognose noch aktuell ist (spart Anfragen des Monatskontingents)",
+        "ru": "Теперь адаптеру требуется node.js >= 22.19.0\nПрогноз в тарифе Free расширен: не только на сегодня, а на сегодня и завтра\nИсправлено: тариф Plus в pvnode v2 запрашивал данные только каждые 60 минут вместо каждых 10 минут\npvnode: добавлены ежедневные состояния энергии для дополнительных дней прогноза (`energy.day2` ... `energy.day6`) в тарифах Light/Plus\npvnode: добавлены почасовые состояния для дополнительных дней прогноза (`energy.hoursDay2` ... `energy.hoursDay6`, `power.hoursDay2` ... `power.hoursDay6`), если почасовые состояния включены\npvnode: запрос при запуске адаптера пропускается, если сохранённый прогноз ещё актуален (экономит запросы месячной квоты)",
+        "pt": "O adaptador agora requer node.js >= 22.19.0\nPrevisão do plano Free ampliada de somente hoje para hoje e amanhã\nCorrigido: o plano Plus do pvnode v2 consultava somente a cada 60 minutos em vez de a cada 10 minutos\npvnode: estados de energia diários para dias de previsão adicionais (`energy.day2` ... `energy.day6`) nos planos Light/Plus\npvnode: estados horários para dias de previsão adicionais (`energy.hoursDay2` ... `energy.hoursDay6`, `power.hoursDay2` ... `power.hoursDay6`) se os estados horários estiverem ativados\npvnode: a solicitação ao iniciar o adaptador é ignorada se a previsão salva ainda estiver atual (economiza solicitações da cota mensal)",
+        "nl": "Adapter vereist nu node.js >= 22.19.0\nVoorspelling van het Free-abonnement gewijzigd van alleen vandaag naar vandaag en morgen\nOpgelost: pvnode v2 Plus-abonnement haalde alleen elke 60 minuten op in plaats van elke 10 minuten\npvnode: dagelijkse energietoestanden voor extra voorspellingsdagen (`energy.day2` ... `energy.day6`) toegevoegd voor Light/Plus\npvnode: uurtoestanden voor extra voorspellingsdagen (`energy.hoursDay2` ... `energy.hoursDay6`, `power.hoursDay2` ... `power.hoursDay6`) toegevoegd als de uurtoestanden zijn ingeschakeld\npvnode: verzoek bij het starten van de adapter wordt overgeslagen als de opgeslagen voorspelling nog actueel is (bespaart verzoeken van het maandquotum)",
+        "fr": "L'adaptateur nécessite désormais node.js >= 22.19.0\nPrévision de la formule Free étendue d'aujourd'hui seulement à aujourd'hui et demain\nCorrigé : la formule Plus de pvnode v2 ne récupérait les données que toutes les 60 minutes au lieu de toutes les 10 minutes\npvnode : ajout d'états d'énergie quotidiens pour les jours de prévision supplémentaires (`energy.day2` ... `energy.day6`) pour les formules Light/Plus\npvnode : ajout d'états horaires pour les jours de prévision supplémentaires (`energy.hoursDay2` ... `energy.hoursDay6`, `power.hoursDay2` ... `power.hoursDay6`) si les états horaires sont activés\npvnode : la requête au démarrage de l'adaptateur est ignorée si la prévision enregistrée est encore actuelle (économise des requêtes du quota mensuel)",
+        "it": "L'adattatore ora richiede node.js >= 22.19.0\nPrevisione del piano Free estesa da solo oggi a oggi e domani\nCorretto: il piano Plus di pvnode v2 recuperava i dati solo ogni 60 minuti invece che ogni 10 minuti\npvnode: aggiunti stati di energia giornalieri per i giorni di previsione aggiuntivi (`energy.day2` ... `energy.day6`) per i piani Light/Plus\npvnode: aggiunti stati orari per i giorni di previsione aggiuntivi (`energy.hoursDay2` ... `energy.hoursDay6`, `power.hoursDay2` ... `power.hoursDay6`) se gli stati orari sono attivati\npvnode: la richiesta all'avvio dell'adattatore viene saltata se la previsione salvata è ancora attuale (risparmia richieste della quota mensile)",
+        "es": "El adaptador ahora requiere node.js >= 22.19.0\nPrevisión del plan Free ampliada de solo hoy a hoy y mañana\nCorregido: el plan Plus de pvnode v2 solo consultaba cada 60 minutos en lugar de cada 10 minutos\npvnode: estados de energía diarios para días de previsión adicionales (`energy.day2` ... `energy.day6`) en los planes Light/Plus\npvnode: estados horarios para días de previsión adicionales (`energy.hoursDay2` ... `energy.hoursDay6`, `power.hoursDay2` ... `power.hoursDay6`) si los estados horarios están activados\npvnode: se omite la solicitud al iniciar el adaptador si la previsión guardada sigue vigente (ahorra solicitudes de la cuota mensual)",
+        "pl": "Adapter wymaga teraz node.js >= 22.19.0\nPrognoza w planie Free zmieniona z tylko dziś na dziś i jutro\nNaprawiono: plan Plus pvnode v2 pobierał dane tylko co 60 minut zamiast co 10 minut\npvnode: dodano dzienne stany energii dla dodatkowych dni prognozy (`energy.day2` ... `energy.day6`) w planach Light/Plus\npvnode: dodano stany godzinowe dla dodatkowych dni prognozy (`energy.hoursDay2` ... `energy.hoursDay6`, `power.hoursDay2` ... `power.hoursDay6`), jeśli stany godzinowe są włączone\npvnode: żądanie przy uruchomieniu adaptera jest pomijane, jeśli zapisana prognoza jest nadal aktualna (oszczędza żądania z miesięcznego limitu)",
+        "uk": "Тепер адаптеру потрібен node.js >= 22.19.0\nПрогноз у тарифі Free розширено: не лише на сьогодні, а на сьогодні та завтра\nВиправлено: тариф Plus у pvnode v2 запитував дані лише кожні 60 хвилин замість кожних 10 хвилин\npvnode: додано щоденні стани енергії для додаткових днів прогнозу (`energy.day2` ... `energy.day6`) у тарифах Light/Plus\npvnode: додано погодинні стани для додаткових днів прогнозу (`energy.hoursDay2` ... `energy.hoursDay6`, `power.hoursDay2` ... `power.hoursDay6`), якщо погодинні стани ввімкнено\npvnode: запит під час запуску адаптера пропускається, якщо збережений прогноз ще актуальний (заощаджує запити місячної квоти)",
+        "zh-cn": "适配器现在需要 node.js >= 22.19.0\nFree 套餐的预测从仅今天改为今天和明天\n修复：pvnode v2 Plus 套餐仅每 60 分钟获取一次数据，而不是每 10 分钟一次\npvnode：为 Light/Plus 套餐添加额外预测天数的每日能量状态 (`energy.day2` ... `energy.day6`)\npvnode：启用每小时状态时，为额外预测天数添加每小时状态 (`energy.hoursDay2` ... `energy.hoursDay6`, `power.hoursDay2` ... `power.hoursDay6`)\npvnode：如果已保存的预测仍为最新，则在适配器启动时跳过请求（节省每月配额中的请求）"
       },
       "6.2.0": {
         "en": "pvnode API v2 support: plant configuration via Site ID in the pvnode portal — create a site at https://pvnode.com/sites/new\npvnode v2: per-string forecasts — each configured plant receives its own forecast matched by index (plant 1 → string 0, etc.)\npvnode subscription tiers (Free / Light / Plus) replace the old paid-account checkbox; poll interval is set automatically per tier\npvnode v1: rotating round-robin fetch — one plant per poll cycle instead of one combined request; each plant receives an individual API call\nPoll interval field hidden for pvnode (auto-managed)\nUpdate Documentation of pvnode\nInclude warning for v1 and error after 31.12.26. The adapter cannot use v1 after this date anymore",
@@ -96,16 +96,16 @@
       }
     },
     "titleLang": {
-      "en": "PV-Forecast",
+      "en": "PV forecast",
       "de": "PV-Prognose",
-      "ru": "PV-прогноз",
-      "pt": "Previsão PV",
+      "ru": "Прогноз PV",
+      "pt": "Previsão FV",
       "nl": "PV-prognose",
       "fr": "Prévision PV",
-      "it": "PV-Previsione",
-      "es": "Pronóstico de PV",
-      "pl": "PV-Prognoza",
-      "uk": "PV-Прогноз",
+      "it": "Previsione FV",
+      "es": "Previsión FV",
+      "pl": "Prognoza PV",
+      "uk": "Прогноз PV",
       "zh-cn": "光伏预测"
     },
     "desc": {
@@ -270,16 +270,16 @@
       "type": "folder",
       "common": {
         "name": {
-          "en": "PV-Plants",
+          "en": "PV plants",
           "de": "PV-Anlagen",
-          "ru": "PV-установки",
-          "pt": "Usinas fotovoltaicas",
+          "ru": "Установки PV",
+          "pt": "Sistemas FV",
           "nl": "PV-installaties",
           "fr": "Installations PV",
-          "it": "Impianti fotovoltaici",
-          "es": "Plantas fotovoltaicas",
-          "pl": "Fotowoltaika",
-          "uk": "ПВ-Планти",
+          "it": "Impianti FV",
+          "es": "Instalaciones FV",
+          "pl": "Instalacje PV",
+          "uk": "Установки PV",
           "zh-cn": "光伏电站"
         }
       },
@@ -291,16 +291,16 @@
       "common": {
         "name": {
           "en": "Summary",
-          "de": "Zusammenfassung",
-          "ru": "Резюме",
+          "de": "Übersicht",
+          "ru": "Сводка",
           "pt": "Resumo",
-          "nl": "Samenvatting",
-          "fr": "Résumé",
-          "it": "Sommario",
+          "nl": "Overzicht",
+          "fr": "Récapitulatif",
+          "it": "Riepilogo",
           "es": "Resumen",
-          "pl": "Streszczenie",
-          "uk": "Редакція",
-          "zh-cn": "概括"
+          "pl": "Podsumowanie",
+          "uk": "Огляд",
+          "zh-cn": "摘要"
         }
       },
       "native": {}
@@ -312,15 +312,15 @@
         "name": {
           "en": "Estimated power",
           "de": "Geschätzte Leistung",
-          "ru": "Расчетная мощность",
+          "ru": "Расчётная мощность",
           "pt": "Potência estimada",
           "nl": "Geschat vermogen",
           "fr": "Puissance estimée",
           "it": "Potenza stimata",
           "es": "Potencia estimada",
           "pl": "Szacowana moc",
-          "uk": "Орієнтовна потужність",
-          "zh-cn": "估计功率"
+          "uk": "Розрахункова потужність",
+          "zh-cn": "预计功率"
         }
       },
       "native": {}
@@ -332,15 +332,15 @@
         "name": {
           "en": "Estimated power (now)",
           "de": "Geschätzte Leistung (jetzt)",
-          "ru": "Расчетная мощность (сейчас)",
+          "ru": "Расчётная мощность (сейчас)",
           "pt": "Potência estimada (agora)",
           "nl": "Geschat vermogen (nu)",
           "fr": "Puissance estimée (maintenant)",
           "it": "Potenza stimata (ora)",
           "es": "Potencia estimada (ahora)",
           "pl": "Szacowana moc (teraz)",
-          "uk": "Орієнтовна потужність (нині)",
-          "zh-cn": "估计功率（现在）"
+          "uk": "Розрахункова потужність (зараз)",
+          "zh-cn": "预计功率（当前）"
         },
         "type": "number",
         "role": "value",
@@ -357,7 +357,7 @@
       "common": {
         "name": {
           "en": "Total power installed",
-          "de": "Gesamtleistung installiert",
+          "de": "Installierte Gesamtleistung",
           "ru": "Общая установленная мощность",
           "pt": "Potência total instalada",
           "nl": "Totaal geïnstalleerd vermogen",
@@ -365,7 +365,7 @@
           "it": "Potenza totale installata",
           "es": "Potencia total instalada",
           "pl": "Całkowita moc zainstalowana",
-          "uk": "Загальна потужність встановлена",
+          "uk": "Загальна встановлена потужність",
           "zh-cn": "总装机功率"
         },
         "type": "number",
@@ -384,15 +384,15 @@
         "name": {
           "en": "Estimated energy",
           "de": "Geschätzte Energie",
-          "ru": "Расчетная энергия",
+          "ru": "Расчётная энергия",
           "pt": "Energia estimada",
-          "nl": "geschatte energie",
+          "nl": "Geschatte energie",
           "fr": "Énergie estimée",
           "it": "Energia stimata",
           "es": "Energía estimada",
           "pl": "Szacowana energia",
-          "uk": "Оцінена енергія",
-          "zh-cn": "估计能量"
+          "uk": "Розрахункова енергія",
+          "zh-cn": "预计发电量"
         }
       },
       "native": {}
@@ -404,15 +404,15 @@
         "name": {
           "en": "Estimated energy (today until now)",
           "de": "Geschätzte Energie (heute bis jetzt)",
-          "ru": "Расчетная энергия (сегодня по настоящее время)",
+          "ru": "Расчётная энергия (сегодня до текущего момента)",
           "pt": "Energia estimada (hoje até agora)",
           "nl": "Geschatte energie (vandaag tot nu)",
           "fr": "Énergie estimée (aujourd'hui jusqu'à maintenant)",
-          "it": "Energia stimata (da oggi ad oggi)",
+          "it": "Energia stimata (oggi fino ad ora)",
           "es": "Energía estimada (hoy hasta ahora)",
-          "pl": "Szacowana energia (dzisiaj do teraz)",
-          "uk": "Оцінена енергія (до сьогодні)",
-          "zh-cn": "估计能量（今天到现在）"
+          "pl": "Szacowana energia (dziś do teraz)",
+          "uk": "Розрахункова енергія (сьогодні до цього моменту)",
+          "zh-cn": "预计发电量（今天截至目前）"
         },
         "type": "number",
         "role": "value",
@@ -430,15 +430,15 @@
         "name": {
           "en": "Estimated energy (today)",
           "de": "Geschätzte Energie (heute)",
-          "ru": "Расчетная энергия (сегодня)",
+          "ru": "Расчётная энергия (сегодня)",
           "pt": "Energia estimada (hoje)",
           "nl": "Geschatte energie (vandaag)",
           "fr": "Énergie estimée (aujourd'hui)",
           "it": "Energia stimata (oggi)",
           "es": "Energía estimada (hoy)",
-          "pl": "Szacowana energia (dzisiaj)",
-          "uk": "Оцінена енергія (субота)",
-          "zh-cn": "估计能量（今天）"
+          "pl": "Szacowana energia (dziś)",
+          "uk": "Розрахункова енергія (сьогодні)",
+          "zh-cn": "预计发电量（今天）"
         },
         "type": "number",
         "role": "value",
@@ -455,16 +455,16 @@
       "common": {
         "name": {
           "en": "Estimated energy (until end of day)",
-          "de": "Geschätzte Energie (bis Ende des Tages)",
-          "ru": "Оценка энергии (до конца дня)",
-          "pt": "Energia estimada (até final do dia)",
-          "nl": "Geschatte energie (tot eind van de dag)",
-          "fr": "Estimation de l'énergie (jusqu'à fin de journée)",
-          "it": "Energia stimata (fino alla fine del giorno)",
+          "de": "Geschätzte Energie (bis Tagesende)",
+          "ru": "Расчётная энергия (до конца дня)",
+          "pt": "Energia estimada (até o fim do dia)",
+          "nl": "Geschatte energie (tot het einde van de dag)",
+          "fr": "Énergie estimée (jusqu'à la fin de la journée)",
+          "it": "Energia stimata (fino a fine giornata)",
           "es": "Energía estimada (hasta el final del día)",
           "pl": "Szacowana energia (do końca dnia)",
-          "uk": "Оцінена енергія (до кінця дня)",
-          "zh-cn": "估计能源(至日结束)"
+          "uk": "Розрахункова енергія (до кінця дня)",
+          "zh-cn": "预计发电量（至今天结束）"
         },
         "type": "number",
         "role": "value",
@@ -482,15 +482,15 @@
         "name": {
           "en": "Estimated energy (tomorrow)",
           "de": "Geschätzte Energie (morgen)",
-          "ru": "Расчетная энергия (завтра)",
+          "ru": "Расчётная энергия (завтра)",
           "pt": "Energia estimada (amanhã)",
           "nl": "Geschatte energie (morgen)",
           "fr": "Énergie estimée (demain)",
           "it": "Energia stimata (domani)",
           "es": "Energía estimada (mañana)",
           "pl": "Szacowana energia (jutro)",
-          "uk": "Орієнтовна енергія (домогосподарка)",
-          "zh-cn": "估计能量（明天）"
+          "uk": "Розрахункова енергія (завтра)",
+          "zh-cn": "预计发电量（明天）"
         },
         "type": "number",
         "role": "value",
@@ -507,7 +507,7 @@
       "common": {
         "name": {
           "en": "Last update (data)",
-          "de": "Letztes Update (Daten)",
+          "de": "Letzte Aktualisierung (Daten)",
           "ru": "Последнее обновление (данные)",
           "pt": "Última atualização (dados)",
           "nl": "Laatste update (gegevens)",
@@ -515,8 +515,8 @@
           "it": "Ultimo aggiornamento (dati)",
           "es": "Última actualización (datos)",
           "pl": "Ostatnia aktualizacja (dane)",
-          "uk": "Останнє оновлення (data)",
-          "zh-cn": "上次更新（数据）"
+          "uk": "Останнє оновлення (дані)",
+          "zh-cn": "最后更新（数据）"
         },
         "type": "number",
         "role": "value.time",
@@ -531,17 +531,17 @@
       "type": "state",
       "common": {
         "name": {
-          "en": "JSON Data",
-          "de": "JSON Daten",
-          "ru": "ДЖСОН Данные",
-          "pt": "J. Dados",
-          "nl": "JSON Data",
-          "fr": "JSON Données",
-          "it": "JSON Dati",
-          "es": "JSON Datos",
-          "pl": "JSON Data",
-          "uk": "Сонце Дані",
-          "zh-cn": "附 件 数据"
+          "en": "JSON data",
+          "de": "JSON-Daten",
+          "ru": "Данные JSON",
+          "pt": "Dados JSON",
+          "nl": "JSON-gegevens",
+          "fr": "Données JSON",
+          "it": "Dati JSON",
+          "es": "Datos JSON",
+          "pl": "Dane JSON",
+          "uk": "Дані JSON",
+          "zh-cn": "JSON 数据"
         },
         "type": "string",
         "role": "json",
@@ -558,15 +558,15 @@
         "name": {
           "en": "Graph data in JSON format",
           "de": "Diagrammdaten im JSON-Format",
-          "ru": "Графические данные в формате JSON",
-          "pt": "Dados do gráfico no formato JSON",
-          "nl": "Grafiekgegevens in JSON-indeling",
-          "fr": "Données de graphique au format JSON",
-          "it": "Dati grafici in formato JSON",
-          "es": "Graficar datos en formato JSON",
+          "ru": "Данные графика в формате JSON",
+          "pt": "Dados do gráfico em formato JSON",
+          "nl": "Grafiekgegevens in JSON-formaat",
+          "fr": "Données du graphique au format JSON",
+          "it": "Dati del grafico in formato JSON",
+          "es": "Datos del gráfico en formato JSON",
           "pl": "Dane wykresu w formacie JSON",
-          "uk": "Графічні дані в форматі JSON",
-          "zh-cn": "JSON格式的图形数据"
+          "uk": "Дані графіка у форматі JSON",
+          "zh-cn": "JSON 格式的图表数据"
         },
         "type": "string",
         "role": "json",
@@ -583,15 +583,15 @@
         "name": {
           "en": "Table data in JSON format",
           "de": "Tabellendaten im JSON-Format",
-          "ru": "Табличные данные в формате JSON",
-          "pt": "Dados da tabela no formato JSON",
-          "nl": "Tabelgegevens in JSON-indeling",
-          "fr": "Données de table au format JSON",
+          "ru": "Данные таблицы в формате JSON",
+          "pt": "Dados da tabela em formato JSON",
+          "nl": "Tabelgegevens in JSON-formaat",
+          "fr": "Données du tableau au format JSON",
           "it": "Dati della tabella in formato JSON",
-          "es": "Tabla de datos en formato JSON",
+          "es": "Datos de la tabla en formato JSON",
           "pl": "Dane tabeli w formacie JSON",
-          "uk": "Дані таблиці в форматі JSON",
-          "zh-cn": "JSON格式的表格数据"
+          "uk": "Дані таблиці у форматі JSON",
+          "zh-cn": "JSON 格式的表格数据"
         },
         "type": "string",
         "role": "json",

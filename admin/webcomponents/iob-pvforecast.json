@@ -10,10 +10,10 @@
         "nl": "PV-prognose",
         "fr": "Prévision PV",
         "it": "Previsione FV",
-        "es": "Pronóstico FV",
+        "es": "Previsión FV",
         "pl": "Prognoza PV",
         "uk": "Прогноз PV",
-        "zh-cn": "光伏预报"
+        "zh-cn": "光伏预测"
     },
     "description": {
         "en": "Forecast of pvforecast for several days: power curve, energy per day, clear sky and variability band",
